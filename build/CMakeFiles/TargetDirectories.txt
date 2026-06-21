@@ -1,0 +1,3 @@
+/home/wevix/SportsVenueBooking/build/CMakeFiles/VenueServerApp.dir
+/home/wevix/SportsVenueBooking/build/CMakeFiles/edit_cache.dir
+/home/wevix/SportsVenueBooking/build/CMakeFiles/rebuild_cache.dir
