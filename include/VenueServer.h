@@ -12,10 +12,10 @@ public:
     VenueServer(EventLoop* loop,
                 const InetAddress& listenAddr,
                 const string& nameArg);
-
     void start();
 
 private:
+    
     // 新连接建立/断开
     void onConnection(const TcpConnectionPtr& conn);
 

@@ -225,29 +225,77 @@ src/db/Connection.cc.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/VenueServerApp.dir/build.make CMakeFiles/VenueServerApp.dir/src/db/Connection.cc.s
 .PHONY : src/db/Connection.cc.s
 
-src/db/RedisClient.o: src/db/RedisClient.cc.o
-.PHONY : src/db/RedisClient.o
+src/db/RedisConnection.o: src/db/RedisConnection.cc.o
+.PHONY : src/db/RedisConnection.o
 
 # target to build an object file
-src/db/RedisClient.cc.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VenueServerApp.dir/build.make CMakeFiles/VenueServerApp.dir/src/db/RedisClient.cc.o
-.PHONY : src/db/RedisClient.cc.o
+src/db/RedisConnection.cc.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VenueServerApp.dir/build.make CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.o
+.PHONY : src/db/RedisConnection.cc.o
 
-src/db/RedisClient.i: src/db/RedisClient.cc.i
-.PHONY : src/db/RedisClient.i
+src/db/RedisConnection.i: src/db/RedisConnection.cc.i
+.PHONY : src/db/RedisConnection.i
 
 # target to preprocess a source file
-src/db/RedisClient.cc.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VenueServerApp.dir/build.make CMakeFiles/VenueServerApp.dir/src/db/RedisClient.cc.i
-.PHONY : src/db/RedisClient.cc.i
+src/db/RedisConnection.cc.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VenueServerApp.dir/build.make CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.i
+.PHONY : src/db/RedisConnection.cc.i
 
-src/db/RedisClient.s: src/db/RedisClient.cc.s
-.PHONY : src/db/RedisClient.s
+src/db/RedisConnection.s: src/db/RedisConnection.cc.s
+.PHONY : src/db/RedisConnection.s
 
 # target to generate assembly for a file
-src/db/RedisClient.cc.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/VenueServerApp.dir/build.make CMakeFiles/VenueServerApp.dir/src/db/RedisClient.cc.s
-.PHONY : src/db/RedisClient.cc.s
+src/db/RedisConnection.cc.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VenueServerApp.dir/build.make CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.s
+.PHONY : src/db/RedisConnection.cc.s
+
+src/db/RedisConnectionPool.o: src/db/RedisConnectionPool.cc.o
+.PHONY : src/db/RedisConnectionPool.o
+
+# target to build an object file
+src/db/RedisConnectionPool.cc.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VenueServerApp.dir/build.make CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.o
+.PHONY : src/db/RedisConnectionPool.cc.o
+
+src/db/RedisConnectionPool.i: src/db/RedisConnectionPool.cc.i
+.PHONY : src/db/RedisConnectionPool.i
+
+# target to preprocess a source file
+src/db/RedisConnectionPool.cc.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VenueServerApp.dir/build.make CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.i
+.PHONY : src/db/RedisConnectionPool.cc.i
+
+src/db/RedisConnectionPool.s: src/db/RedisConnectionPool.cc.s
+.PHONY : src/db/RedisConnectionPool.s
+
+# target to generate assembly for a file
+src/db/RedisConnectionPool.cc.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VenueServerApp.dir/build.make CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.s
+.PHONY : src/db/RedisConnectionPool.cc.s
+
+src/db/dao/RedisModel.o: src/db/dao/RedisModel.cc.o
+.PHONY : src/db/dao/RedisModel.o
+
+# target to build an object file
+src/db/dao/RedisModel.cc.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VenueServerApp.dir/build.make CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.o
+.PHONY : src/db/dao/RedisModel.cc.o
+
+src/db/dao/RedisModel.i: src/db/dao/RedisModel.cc.i
+.PHONY : src/db/dao/RedisModel.i
+
+# target to preprocess a source file
+src/db/dao/RedisModel.cc.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VenueServerApp.dir/build.make CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.i
+.PHONY : src/db/dao/RedisModel.cc.i
+
+src/db/dao/RedisModel.s: src/db/dao/RedisModel.cc.s
+.PHONY : src/db/dao/RedisModel.s
+
+# target to generate assembly for a file
+src/db/dao/RedisModel.cc.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/VenueServerApp.dir/build.make CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.s
+.PHONY : src/db/dao/RedisModel.cc.s
 
 src/db/dao/UserModel.o: src/db/dao/UserModel.cc.o
 .PHONY : src/db/dao/UserModel.o
@@ -342,9 +390,15 @@ help:
 	@echo "... src/db/Connection.o"
 	@echo "... src/db/Connection.i"
 	@echo "... src/db/Connection.s"
-	@echo "... src/db/RedisClient.o"
-	@echo "... src/db/RedisClient.i"
-	@echo "... src/db/RedisClient.s"
+	@echo "... src/db/RedisConnection.o"
+	@echo "... src/db/RedisConnection.i"
+	@echo "... src/db/RedisConnection.s"
+	@echo "... src/db/RedisConnectionPool.o"
+	@echo "... src/db/RedisConnectionPool.i"
+	@echo "... src/db/RedisConnectionPool.s"
+	@echo "... src/db/dao/RedisModel.o"
+	@echo "... src/db/dao/RedisModel.i"
+	@echo "... src/db/dao/RedisModel.s"
 	@echo "... src/db/dao/UserModel.o"
 	@echo "... src/db/dao/UserModel.i"
 	@echo "... src/db/dao/UserModel.s"

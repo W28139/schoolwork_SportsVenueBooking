@@ -30,7 +30,7 @@ if __name__ == "__main__":
     # 1. 测试注册 (REG_MSG = 3)
     reg_data = {
         "msgid": 3,
-        "name": "wevix_test",
+        "name": "ttwevt2isx_test",
         "password": "666"
     }
     res_reg = send_request(reg_data)
@@ -38,7 +38,7 @@ if __name__ == "__main__":
     # 2. 测试登录 (LOGIN_MSG = 1)
     login_data = {
         "msgid": 1,
-        "name": "wevix_test",
+        "name": "ttwevt2isx_test",
         "password": "666"
     }
     res_login = send_request(login_data)
@@ -49,7 +49,7 @@ if __name__ == "__main__":
         # 3. 测试查询场地 (QUERY_VENUE_MSG = 5)
         query_data = {
             "msgid": 5,
-            "date": "2023-11-11"
+            "date": "2023-11-12"
         }
         send_request(query_data)
 
@@ -58,11 +58,12 @@ if __name__ == "__main__":
             "msgid": 7,
             "user_id": user_id,
             "venue_id": 1, # 假设库里有ID为1的场地
-            "date": "2023-11-11",
-            "slot": 3 # 假设预约第3时段
+            "date": "2023-11-12",
+            "time_slot": 3 # 假设预约第3时段
         }
         send_request(book_data)
         
         # 5. 再次测试预约同一个场地（模拟冲突测试）
         print("尝试重复预约同一时段...")
         send_request(book_data)
+        print(1)

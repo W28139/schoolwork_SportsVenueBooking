@@ -6,6 +6,7 @@
 #include "UserModel.h"
 #include "VenueModel.h"
 #include <nlohmann/json.hpp>
+#include "RedisModel.h"
 
 using namespace muduo;
 using namespace muduo::net;
@@ -13,9 +14,13 @@ using json = nlohmann::json;
 
 using MsgHandler = std::function<void(const TcpConnectionPtr&, json&)>;
 
+class RedisModel;
+
 class VenueService {
 public:
     static VenueService* instance();
+    VenueService(const VenueService&) = delete;
+    VenueService& operator=(const VenueService&) = delete;
     
     // 处理登录业务
     void login(const TcpConnectionPtr& conn, json& js);
@@ -29,6 +34,9 @@ public:
     // 获取消息对应的处理器
     MsgHandler getHandler(int msgid);
 
+    // 连接Redis
+    // void connectRedis(const std::string& ip, int port);
+
 private:
     VenueService();
     
@@ -38,4 +46,8 @@ private:
     // 数据操作对象
     UserModel _userModel;
     VenueModel _venueModel;
+    RedisModel _redisModel;
+
+    static std::once_flag _onceFlag; // 用于std::call_once确保单例初始化一次
+    static VenueService* _instance;
 };

@@ -9,27 +9,16 @@ using json = nlohmann::json;
 using namespace std::placeholders;
 
 VenueServer::VenueServer(EventLoop* loop,
-                         const InetAddress& listenAddr,
-                         const string& nameArg)
+                        const InetAddress& listenAddr,
+                        const string& nameArg)
     : server_(loop, listenAddr, nameArg),
       loop_(loop)
 {
-    // 设置连接回调
-    server_.setConnectionCallback(
-        std::bind(&VenueServer::onConnection,
-                  this,
-                  _1));
+    server_.setConnectionCallback(std::bind(&VenueServer::onConnection,this,_1));
 
-    // 设置读写回调
-    server_.setMessageCallback(
-        std::bind(&VenueServer::onMessage,
-                  this,
-                  _1,
-                  _2,
-                  _3));
+    server_.setMessageCallback(std::bind(&VenueServer::onMessage,this,_1,_2,_3));
 
-    // 设置线程数量（根据需要修改）
-    server_.setThreadNum(4);
+    server_.setThreadNum(18);
 }
 
 void VenueServer::start()
@@ -42,9 +31,7 @@ void VenueServer::onConnection(const TcpConnectionPtr& conn)
 {
     if (conn->connected())
     {
-        std::cout << "New connection : "
-                  << conn->peerAddress().toIpPort()
-                  << std::endl;
+        std::cout << "New connection : "<< conn->peerAddress().toIpPort() << std::endl;
     }
 }
 
@@ -67,7 +54,6 @@ void VenueServer::onMessage(const TcpConnectionPtr& conn, Buffer* buffer, Timest
     } 
     catch (const std::exception& e) {
         cout << "JSON parse error or msgid missing: " << e.what() <<endl;
-        // 可以选择关闭非法连接
-        // conn->shutdown(); 
+        conn->shutdown(); 
     }
 }

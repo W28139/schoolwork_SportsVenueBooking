@@ -1,0 +1,7 @@
+ip=127.0.0.1
+port=6379
+password=
+initSize=10
+maxSize=100
+maxIdleTime=60
+connectionTimeout=100

@@ -125,24 +125,52 @@ CMakeFiles/VenueServerApp.dir/src/db/Connection.cc.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VenueServerApp.dir/src/db/Connection.cc.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/wevix/SportsVenueBooking/src/db/Connection.cc -o CMakeFiles/VenueServerApp.dir/src/db/Connection.cc.s
 
-CMakeFiles/VenueServerApp.dir/src/db/RedisClient.cc.o: CMakeFiles/VenueServerApp.dir/flags.make
-CMakeFiles/VenueServerApp.dir/src/db/RedisClient.cc.o: /home/wevix/SportsVenueBooking/src/db/RedisClient.cc
-CMakeFiles/VenueServerApp.dir/src/db/RedisClient.cc.o: CMakeFiles/VenueServerApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wevix/SportsVenueBooking/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/VenueServerApp.dir/src/db/RedisClient.cc.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VenueServerApp.dir/src/db/RedisClient.cc.o -MF CMakeFiles/VenueServerApp.dir/src/db/RedisClient.cc.o.d -o CMakeFiles/VenueServerApp.dir/src/db/RedisClient.cc.o -c /home/wevix/SportsVenueBooking/src/db/RedisClient.cc
+CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.o: CMakeFiles/VenueServerApp.dir/flags.make
+CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.o: /home/wevix/SportsVenueBooking/src/db/RedisConnection.cc
+CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.o: CMakeFiles/VenueServerApp.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wevix/SportsVenueBooking/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.o -MF CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.o.d -o CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.o -c /home/wevix/SportsVenueBooking/src/db/RedisConnection.cc
 
-CMakeFiles/VenueServerApp.dir/src/db/RedisClient.cc.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VenueServerApp.dir/src/db/RedisClient.cc.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/wevix/SportsVenueBooking/src/db/RedisClient.cc > CMakeFiles/VenueServerApp.dir/src/db/RedisClient.cc.i
+CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/wevix/SportsVenueBooking/src/db/RedisConnection.cc > CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.i
 
-CMakeFiles/VenueServerApp.dir/src/db/RedisClient.cc.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VenueServerApp.dir/src/db/RedisClient.cc.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/wevix/SportsVenueBooking/src/db/RedisClient.cc -o CMakeFiles/VenueServerApp.dir/src/db/RedisClient.cc.s
+CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/wevix/SportsVenueBooking/src/db/RedisConnection.cc -o CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.s
+
+CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.o: CMakeFiles/VenueServerApp.dir/flags.make
+CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.o: /home/wevix/SportsVenueBooking/src/db/RedisConnectionPool.cc
+CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.o: CMakeFiles/VenueServerApp.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wevix/SportsVenueBooking/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.o -MF CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.o.d -o CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.o -c /home/wevix/SportsVenueBooking/src/db/RedisConnectionPool.cc
+
+CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/wevix/SportsVenueBooking/src/db/RedisConnectionPool.cc > CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.i
+
+CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/wevix/SportsVenueBooking/src/db/RedisConnectionPool.cc -o CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.s
+
+CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.o: CMakeFiles/VenueServerApp.dir/flags.make
+CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.o: /home/wevix/SportsVenueBooking/src/db/dao/RedisModel.cc
+CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.o: CMakeFiles/VenueServerApp.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wevix/SportsVenueBooking/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.o -MF CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.o.d -o CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.o -c /home/wevix/SportsVenueBooking/src/db/dao/RedisModel.cc
+
+CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/wevix/SportsVenueBooking/src/db/dao/RedisModel.cc > CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.i
+
+CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/wevix/SportsVenueBooking/src/db/dao/RedisModel.cc -o CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.s
 
 CMakeFiles/VenueServerApp.dir/src/db/dao/UserModel.cc.o: CMakeFiles/VenueServerApp.dir/flags.make
 CMakeFiles/VenueServerApp.dir/src/db/dao/UserModel.cc.o: /home/wevix/SportsVenueBooking/src/db/dao/UserModel.cc
 CMakeFiles/VenueServerApp.dir/src/db/dao/UserModel.cc.o: CMakeFiles/VenueServerApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wevix/SportsVenueBooking/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/VenueServerApp.dir/src/db/dao/UserModel.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wevix/SportsVenueBooking/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/VenueServerApp.dir/src/db/dao/UserModel.cc.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VenueServerApp.dir/src/db/dao/UserModel.cc.o -MF CMakeFiles/VenueServerApp.dir/src/db/dao/UserModel.cc.o.d -o CMakeFiles/VenueServerApp.dir/src/db/dao/UserModel.cc.o -c /home/wevix/SportsVenueBooking/src/db/dao/UserModel.cc
 
 CMakeFiles/VenueServerApp.dir/src/db/dao/UserModel.cc.i: cmake_force
@@ -156,7 +184,7 @@ CMakeFiles/VenueServerApp.dir/src/db/dao/UserModel.cc.s: cmake_force
 CMakeFiles/VenueServerApp.dir/src/db/dao/VenueModel.cc.o: CMakeFiles/VenueServerApp.dir/flags.make
 CMakeFiles/VenueServerApp.dir/src/db/dao/VenueModel.cc.o: /home/wevix/SportsVenueBooking/src/db/dao/VenueModel.cc
 CMakeFiles/VenueServerApp.dir/src/db/dao/VenueModel.cc.o: CMakeFiles/VenueServerApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wevix/SportsVenueBooking/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/VenueServerApp.dir/src/db/dao/VenueModel.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wevix/SportsVenueBooking/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/VenueServerApp.dir/src/db/dao/VenueModel.cc.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VenueServerApp.dir/src/db/dao/VenueModel.cc.o -MF CMakeFiles/VenueServerApp.dir/src/db/dao/VenueModel.cc.o.d -o CMakeFiles/VenueServerApp.dir/src/db/dao/VenueModel.cc.o -c /home/wevix/SportsVenueBooking/src/db/dao/VenueModel.cc
 
 CMakeFiles/VenueServerApp.dir/src/db/dao/VenueModel.cc.i: cmake_force
@@ -170,7 +198,7 @@ CMakeFiles/VenueServerApp.dir/src/db/dao/VenueModel.cc.s: cmake_force
 CMakeFiles/VenueServerApp.dir/src/main.cc.o: CMakeFiles/VenueServerApp.dir/flags.make
 CMakeFiles/VenueServerApp.dir/src/main.cc.o: /home/wevix/SportsVenueBooking/src/main.cc
 CMakeFiles/VenueServerApp.dir/src/main.cc.o: CMakeFiles/VenueServerApp.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wevix/SportsVenueBooking/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/VenueServerApp.dir/src/main.cc.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wevix/SportsVenueBooking/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/VenueServerApp.dir/src/main.cc.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/VenueServerApp.dir/src/main.cc.o -MF CMakeFiles/VenueServerApp.dir/src/main.cc.o.d -o CMakeFiles/VenueServerApp.dir/src/main.cc.o -c /home/wevix/SportsVenueBooking/src/main.cc
 
 CMakeFiles/VenueServerApp.dir/src/main.cc.i: cmake_force
@@ -187,7 +215,9 @@ VenueServerApp_OBJECTS = \
 "CMakeFiles/VenueServerApp.dir/src/VenueService.cc.o" \
 "CMakeFiles/VenueServerApp.dir/src/db/CommonConnectionPool.cc.o" \
 "CMakeFiles/VenueServerApp.dir/src/db/Connection.cc.o" \
-"CMakeFiles/VenueServerApp.dir/src/db/RedisClient.cc.o" \
+"CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.o" \
+"CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.o" \
+"CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.o" \
 "CMakeFiles/VenueServerApp.dir/src/db/dao/UserModel.cc.o" \
 "CMakeFiles/VenueServerApp.dir/src/db/dao/VenueModel.cc.o" \
 "CMakeFiles/VenueServerApp.dir/src/main.cc.o"
@@ -199,13 +229,15 @@ VenueServerApp_EXTERNAL_OBJECTS =
 /home/wevix/SportsVenueBooking/bin/VenueServerApp: CMakeFiles/VenueServerApp.dir/src/VenueService.cc.o
 /home/wevix/SportsVenueBooking/bin/VenueServerApp: CMakeFiles/VenueServerApp.dir/src/db/CommonConnectionPool.cc.o
 /home/wevix/SportsVenueBooking/bin/VenueServerApp: CMakeFiles/VenueServerApp.dir/src/db/Connection.cc.o
-/home/wevix/SportsVenueBooking/bin/VenueServerApp: CMakeFiles/VenueServerApp.dir/src/db/RedisClient.cc.o
+/home/wevix/SportsVenueBooking/bin/VenueServerApp: CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.o
+/home/wevix/SportsVenueBooking/bin/VenueServerApp: CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.o
+/home/wevix/SportsVenueBooking/bin/VenueServerApp: CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.o
 /home/wevix/SportsVenueBooking/bin/VenueServerApp: CMakeFiles/VenueServerApp.dir/src/db/dao/UserModel.cc.o
 /home/wevix/SportsVenueBooking/bin/VenueServerApp: CMakeFiles/VenueServerApp.dir/src/db/dao/VenueModel.cc.o
 /home/wevix/SportsVenueBooking/bin/VenueServerApp: CMakeFiles/VenueServerApp.dir/src/main.cc.o
 /home/wevix/SportsVenueBooking/bin/VenueServerApp: CMakeFiles/VenueServerApp.dir/build.make
 /home/wevix/SportsVenueBooking/bin/VenueServerApp: CMakeFiles/VenueServerApp.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/wevix/SportsVenueBooking/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX executable /home/wevix/SportsVenueBooking/bin/VenueServerApp"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/wevix/SportsVenueBooking/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Linking CXX executable /home/wevix/SportsVenueBooking/bin/VenueServerApp"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/VenueServerApp.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
