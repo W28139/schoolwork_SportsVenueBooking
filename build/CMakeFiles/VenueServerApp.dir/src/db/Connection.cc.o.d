@@ -1,7 +1,7 @@
 CMakeFiles/VenueServerApp.dir/src/db/Connection.cc.o: \
  /home/wevix/SportsVenueBooking/src/db/Connection.cc \
  /usr/include/stdc-predef.h \
- /home/wevix/SportsVenueBooking/include/Connection.h \
+ /home/wevix/SportsVenueBooking/include/db/Connection.h \
  /usr/include/mysql/mysql.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \

@@ -1,5 +1,6 @@
 #include "RedisModel.h"
 #include <muduo/base/Logging.h>
+#include <iostream>
 
 // 生成锁 Key: lock:v:{venue_id}:{date}:{slot}
 std::string RedisModel::makeLockKey(int vid, const std::string& date, int slot) 
@@ -83,4 +84,24 @@ void RedisModel::delVenueCache(const std::string& date)
     std::string key = makeCacheKey(date);
     redisReply* reply = (redisReply*)redis->execute("DEL %s", key.c_str());
     if (reply) freeReplyObject(reply);
+}
+
+void RedisModel::clearAllVenueCache() {
+    auto redis = RedisConnectionPool::getInstance()->getConnection();
+    if (!redis) return;
+
+    // 关键修改：匹配你 Redis 里真实的键名格式
+    const char* lua_script = 
+        "local keys = redis.call('keys', 'cache:v_status:*') "
+        "if #keys > 0 then "
+        "  return redis.call('del', unpack(keys)) "
+        "else "
+        "  return 0 "
+        "end";
+
+    redisReply* reply = (redisReply*)redis->execute("EVAL %s 0", lua_script);
+    if (reply) {
+        std::cout << "DEBUG: 成功清除场地缓存，受影响的 Key 数量: " << reply->integer << std::endl;
+        freeReplyObject(reply);
+    }
 }

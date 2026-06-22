@@ -273,9 +273,9 @@ CMakeFiles/VenueServerApp.dir/src/main.cc.o: \
  /usr/include/c++/13/bits/parse_numbers.h \
  /usr/include/c++/13/bits/std_mutex.h \
  /usr/include/c++/13/bits/unique_lock.h \
- /home/wevix/SportsVenueBooking/include/UserModel.h \
- /home/wevix/SportsVenueBooking/include/User.h \
- /home/wevix/SportsVenueBooking/include/VenueModel.h \
+ /home/wevix/SportsVenueBooking/include/model/UserModel.h \
+ /home/wevix/SportsVenueBooking/include/model/User.h \
+ /home/wevix/SportsVenueBooking/include/model/VenueModel.h \
  /usr/include/nlohmann/json.hpp /usr/include/nlohmann/adl_serializer.hpp \
  /usr/include/nlohmann/detail/abi_macros.hpp \
  /usr/include/nlohmann/detail/conversions/from_json.hpp \
@@ -361,16 +361,16 @@ CMakeFiles/VenueServerApp.dir/src/main.cc.o: \
  /usr/include/nlohmann/ordered_map.hpp \
  /usr/include/nlohmann/detail/macro_unscope.hpp \
  /usr/include/nlohmann/thirdparty/hedley/hedley_undef.hpp \
- /home/wevix/SportsVenueBooking/include/Venue.h \
- /home/wevix/SportsVenueBooking/include/RedisModel.h \
- /home/wevix/SportsVenueBooking/include/RedisConnectionPool.h \
+ /home/wevix/SportsVenueBooking/include/model/Venue.h \
+ /home/wevix/SportsVenueBooking/include/model/RedisModel.h \
+ /home/wevix/SportsVenueBooking/include/db/RedisConnectionPool.h \
  /usr/include/c++/13/queue /usr/include/c++/13/deque \
  /usr/include/c++/13/bits/stl_deque.h /usr/include/c++/13/bits/deque.tcc \
  /usr/include/c++/13/bits/stl_queue.h \
  /usr/include/c++/13/condition_variable /usr/include/c++/13/thread \
  /usr/include/c++/13/bits/std_thread.h \
  /usr/include/c++/13/bits/this_thread_sleep.h \
- /home/wevix/SportsVenueBooking/include/RedisConnection.h \
+ /home/wevix/SportsVenueBooking/include/db/RedisConnection.h \
  /usr/local/include/hiredis/hiredis.h /usr/local/include/hiredis/read.h \
  /usr/include/x86_64-linux-gnu/sys/time.h \
  /usr/local/include/hiredis/sds.h /usr/local/include/hiredis/alloc.h \

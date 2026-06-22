@@ -3,15 +3,15 @@
 
 CMakeFiles/VenueServerApp.dir/src/VenueServer.cc.o
  /home/wevix/SportsVenueBooking/src/VenueServer.cc
- /home/wevix/SportsVenueBooking/include/RedisConnection.h
- /home/wevix/SportsVenueBooking/include/RedisConnectionPool.h
- /home/wevix/SportsVenueBooking/include/RedisModel.h
- /home/wevix/SportsVenueBooking/include/User.h
- /home/wevix/SportsVenueBooking/include/UserModel.h
- /home/wevix/SportsVenueBooking/include/Venue.h
- /home/wevix/SportsVenueBooking/include/VenueModel.h
  /home/wevix/SportsVenueBooking/include/VenueServer.h
  /home/wevix/SportsVenueBooking/include/VenueService.h
+ /home/wevix/SportsVenueBooking/include/db/RedisConnection.h
+ /home/wevix/SportsVenueBooking/include/db/RedisConnectionPool.h
+ /home/wevix/SportsVenueBooking/include/model/RedisModel.h
+ /home/wevix/SportsVenueBooking/include/model/User.h
+ /home/wevix/SportsVenueBooking/include/model/UserModel.h
+ /home/wevix/SportsVenueBooking/include/model/Venue.h
+ /home/wevix/SportsVenueBooking/include/model/VenueModel.h
  /home/wevix/SportsVenueBooking/include/public.h
  /usr/include/alloca.h
  /usr/include/asm-generic/bitsperlong.h
@@ -453,15 +453,15 @@ CMakeFiles/VenueServerApp.dir/src/VenueServer.cc.o
 
 CMakeFiles/VenueServerApp.dir/src/VenueService.cc.o
  /home/wevix/SportsVenueBooking/src/VenueService.cc
- /home/wevix/SportsVenueBooking/include/RedisConnection.h
- /home/wevix/SportsVenueBooking/include/RedisConnectionPool.h
- /home/wevix/SportsVenueBooking/include/RedisModel.h
- /home/wevix/SportsVenueBooking/include/User.h
- /home/wevix/SportsVenueBooking/include/UserModel.h
- /home/wevix/SportsVenueBooking/include/Venue.h
- /home/wevix/SportsVenueBooking/include/VenueModel.h
+ /home/wevix/SportsVenueBooking/include/Common.h
  /home/wevix/SportsVenueBooking/include/VenueService.h
- /home/wevix/SportsVenueBooking/src/Common.h
+ /home/wevix/SportsVenueBooking/include/db/RedisConnection.h
+ /home/wevix/SportsVenueBooking/include/db/RedisConnectionPool.h
+ /home/wevix/SportsVenueBooking/include/model/RedisModel.h
+ /home/wevix/SportsVenueBooking/include/model/User.h
+ /home/wevix/SportsVenueBooking/include/model/UserModel.h
+ /home/wevix/SportsVenueBooking/include/model/Venue.h
+ /home/wevix/SportsVenueBooking/include/model/VenueModel.h
  /usr/include/alloca.h
  /usr/include/asm-generic/bitsperlong.h
  /usr/include/asm-generic/errno-base.h
@@ -898,8 +898,8 @@ CMakeFiles/VenueServerApp.dir/src/VenueService.cc.o
 
 CMakeFiles/VenueServerApp.dir/src/db/CommonConnectionPool.cc.o
  /home/wevix/SportsVenueBooking/src/db/CommonConnectionPool.cc
- /home/wevix/SportsVenueBooking/include/CommonConnectionPool.h
- /home/wevix/SportsVenueBooking/include/Connection.h
+ /home/wevix/SportsVenueBooking/include/db/CommonConnectionPool.h
+ /home/wevix/SportsVenueBooking/include/db/Connection.h
  /home/wevix/SportsVenueBooking/include/public.h
  /usr/include/alloca.h
  /usr/include/asm-generic/errno-base.h
@@ -1148,7 +1148,7 @@ CMakeFiles/VenueServerApp.dir/src/db/CommonConnectionPool.cc.o
 
 CMakeFiles/VenueServerApp.dir/src/db/Connection.cc.o
  /home/wevix/SportsVenueBooking/src/db/Connection.cc
- /home/wevix/SportsVenueBooking/include/Connection.h
+ /home/wevix/SportsVenueBooking/include/db/Connection.h
  /home/wevix/SportsVenueBooking/include/public.h
  /usr/include/alloca.h
  /usr/include/asm-generic/errno-base.h
@@ -1348,7 +1348,7 @@ CMakeFiles/VenueServerApp.dir/src/db/Connection.cc.o
 
 CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.o
  /home/wevix/SportsVenueBooking/src/db/RedisConnection.cc
- /home/wevix/SportsVenueBooking/include/RedisConnection.h
+ /home/wevix/SportsVenueBooking/include/db/RedisConnection.h
  /usr/include/alloca.h
  /usr/include/asm-generic/errno-base.h
  /usr/include/asm-generic/errno.h
@@ -1503,8 +1503,8 @@ CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.o
 
 CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.o
  /home/wevix/SportsVenueBooking/src/db/RedisConnectionPool.cc
- /home/wevix/SportsVenueBooking/include/RedisConnection.h
- /home/wevix/SportsVenueBooking/include/RedisConnectionPool.h
+ /home/wevix/SportsVenueBooking/include/db/RedisConnection.h
+ /home/wevix/SportsVenueBooking/include/db/RedisConnectionPool.h
  /usr/include/alloca.h
  /usr/include/asm-generic/errno-base.h
  /usr/include/asm-generic/errno.h
@@ -1743,9 +1743,9 @@ CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.o
 
 CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.o
  /home/wevix/SportsVenueBooking/src/db/dao/RedisModel.cc
- /home/wevix/SportsVenueBooking/include/RedisConnection.h
- /home/wevix/SportsVenueBooking/include/RedisConnectionPool.h
- /home/wevix/SportsVenueBooking/include/RedisModel.h
+ /home/wevix/SportsVenueBooking/include/db/RedisConnection.h
+ /home/wevix/SportsVenueBooking/include/db/RedisConnectionPool.h
+ /home/wevix/SportsVenueBooking/include/model/RedisModel.h
  /usr/include/alloca.h
  /usr/include/asm-generic/errno-base.h
  /usr/include/asm-generic/errno.h
@@ -1910,6 +1910,7 @@ CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.o
  /usr/include/c++/13/iomanip
  /usr/include/c++/13/ios
  /usr/include/c++/13/iosfwd
+ /usr/include/c++/13/iostream
  /usr/include/c++/13/istream
  /usr/include/c++/13/iterator
  /usr/include/c++/13/limits
@@ -2116,10 +2117,10 @@ CMakeFiles/VenueServerApp.dir/src/db/dao/RedisModel.cc.o
 
 CMakeFiles/VenueServerApp.dir/src/db/dao/UserModel.cc.o
  /home/wevix/SportsVenueBooking/src/db/dao/UserModel.cc
- /home/wevix/SportsVenueBooking/include/CommonConnectionPool.h
- /home/wevix/SportsVenueBooking/include/Connection.h
- /home/wevix/SportsVenueBooking/include/User.h
- /home/wevix/SportsVenueBooking/include/UserModel.h
+ /home/wevix/SportsVenueBooking/include/db/CommonConnectionPool.h
+ /home/wevix/SportsVenueBooking/include/db/Connection.h
+ /home/wevix/SportsVenueBooking/include/model/User.h
+ /home/wevix/SportsVenueBooking/include/model/UserModel.h
  /home/wevix/SportsVenueBooking/include/public.h
  /usr/include/alloca.h
  /usr/include/asm-generic/errno-base.h
@@ -2359,10 +2360,10 @@ CMakeFiles/VenueServerApp.dir/src/db/dao/UserModel.cc.o
 
 CMakeFiles/VenueServerApp.dir/src/db/dao/VenueModel.cc.o
  /home/wevix/SportsVenueBooking/src/db/dao/VenueModel.cc
- /home/wevix/SportsVenueBooking/include/CommonConnectionPool.h
- /home/wevix/SportsVenueBooking/include/Connection.h
- /home/wevix/SportsVenueBooking/include/Venue.h
- /home/wevix/SportsVenueBooking/include/VenueModel.h
+ /home/wevix/SportsVenueBooking/include/db/CommonConnectionPool.h
+ /home/wevix/SportsVenueBooking/include/db/Connection.h
+ /home/wevix/SportsVenueBooking/include/model/Venue.h
+ /home/wevix/SportsVenueBooking/include/model/VenueModel.h
  /home/wevix/SportsVenueBooking/include/public.h
  /usr/include/alloca.h
  /usr/include/asm-generic/errno-base.h
@@ -2709,15 +2710,15 @@ CMakeFiles/VenueServerApp.dir/src/db/dao/VenueModel.cc.o
 
 CMakeFiles/VenueServerApp.dir/src/main.cc.o
  /home/wevix/SportsVenueBooking/src/main.cc
- /home/wevix/SportsVenueBooking/include/RedisConnection.h
- /home/wevix/SportsVenueBooking/include/RedisConnectionPool.h
- /home/wevix/SportsVenueBooking/include/RedisModel.h
- /home/wevix/SportsVenueBooking/include/User.h
- /home/wevix/SportsVenueBooking/include/UserModel.h
- /home/wevix/SportsVenueBooking/include/Venue.h
- /home/wevix/SportsVenueBooking/include/VenueModel.h
  /home/wevix/SportsVenueBooking/include/VenueServer.h
  /home/wevix/SportsVenueBooking/include/VenueService.h
+ /home/wevix/SportsVenueBooking/include/db/RedisConnection.h
+ /home/wevix/SportsVenueBooking/include/db/RedisConnectionPool.h
+ /home/wevix/SportsVenueBooking/include/model/RedisModel.h
+ /home/wevix/SportsVenueBooking/include/model/User.h
+ /home/wevix/SportsVenueBooking/include/model/UserModel.h
+ /home/wevix/SportsVenueBooking/include/model/Venue.h
+ /home/wevix/SportsVenueBooking/include/model/VenueModel.h
  /usr/include/alloca.h
  /usr/include/asm-generic/bitsperlong.h
  /usr/include/asm-generic/errno-base.h

@@ -31,6 +31,11 @@ public:
     // 处理预约业务
     void bookVenue(const TcpConnectionPtr& conn, json& js);
 
+    // 管理员添加场地信息
+    void addVenue(const TcpConnectionPtr& conn, json& js);
+    // 管理员删除场地
+    void delVenue(const TcpConnectionPtr& conn, json& js);
+
     // 获取消息对应的处理器
     MsgHandler getHandler(int msgid);
 

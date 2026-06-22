@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/wevix/SportsVenueBooking/include -I/home/wevix/SportsVenueBooking/src -I/home/wevix/SportsVenueBooking/src/thirdparty
+CXX_INCLUDES = -I/home/wevix/SportsVenueBooking/include -I/home/wevix/SportsVenueBooking/include/db -I/home/wevix/SportsVenueBooking/include/model -I/home/wevix/SportsVenueBooking/src -I/home/wevix/SportsVenueBooking/src/thirdparty
 
 CXX_FLAGS = -g -Wall -std=gnu++11
 

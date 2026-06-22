@@ -1,9 +1,9 @@
 CMakeFiles/VenueServerApp.dir/src/db/dao/UserModel.cc.o: \
  /home/wevix/SportsVenueBooking/src/db/dao/UserModel.cc \
  /usr/include/stdc-predef.h \
- /home/wevix/SportsVenueBooking/include/UserModel.h \
- /home/wevix/SportsVenueBooking/include/User.h /usr/include/c++/13/string \
- /usr/include/c++/13/bits/requires_hosted.h \
+ /home/wevix/SportsVenueBooking/include/model/UserModel.h \
+ /home/wevix/SportsVenueBooking/include/model/User.h \
+ /usr/include/c++/13/string /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
  /usr/include/features.h /usr/include/features-time64.h \
@@ -112,7 +112,7 @@ CMakeFiles/VenueServerApp.dir/src/db/dao/UserModel.cc.o: \
  /usr/include/c++/13/bits/functional_hash.h \
  /usr/include/c++/13/bits/hash_bytes.h \
  /usr/include/c++/13/bits/basic_string.tcc \
- /home/wevix/SportsVenueBooking/include/CommonConnectionPool.h \
+ /home/wevix/SportsVenueBooking/include/db/CommonConnectionPool.h \
  /usr/include/c++/13/queue /usr/include/c++/13/deque \
  /usr/include/c++/13/bits/stl_uninitialized.h \
  /usr/include/c++/13/bits/stl_deque.h /usr/include/c++/13/bits/deque.tcc \
@@ -121,7 +121,7 @@ CMakeFiles/VenueServerApp.dir/src/db/dao/UserModel.cc.o: \
  /usr/include/c++/13/bits/vector.tcc /usr/include/c++/13/bits/stl_heap.h \
  /usr/include/c++/13/bits/stl_queue.h \
  /usr/include/c++/13/bits/uses_allocator.h \
- /home/wevix/SportsVenueBooking/include/Connection.h \
+ /home/wevix/SportsVenueBooking/include/db/Connection.h \
  /usr/include/mysql/mysql.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \

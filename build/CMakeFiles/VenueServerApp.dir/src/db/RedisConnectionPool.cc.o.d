@@ -1,7 +1,7 @@
 CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.o: \
  /home/wevix/SportsVenueBooking/src/db/RedisConnectionPool.cc \
  /usr/include/stdc-predef.h \
- /home/wevix/SportsVenueBooking/include/RedisConnectionPool.h \
+ /home/wevix/SportsVenueBooking/include/db/RedisConnectionPool.h \
  /usr/include/c++/13/string /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -165,7 +165,7 @@ CMakeFiles/VenueServerApp.dir/src/db/RedisConnectionPool.cc.o: \
  /usr/include/c++/13/bits/std_thread.h \
  /usr/include/c++/13/bits/this_thread_sleep.h \
  /usr/include/c++/13/functional /usr/include/c++/13/bits/std_function.h \
- /home/wevix/SportsVenueBooking/include/RedisConnection.h \
+ /home/wevix/SportsVenueBooking/include/db/RedisConnection.h \
  /usr/local/include/hiredis/hiredis.h /usr/local/include/hiredis/read.h \
  /usr/include/x86_64-linux-gnu/sys/time.h \
  /usr/local/include/hiredis/sds.h /usr/local/include/hiredis/alloc.h \

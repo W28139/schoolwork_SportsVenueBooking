@@ -1,7 +1,7 @@
 CMakeFiles/VenueServerApp.dir/src/db/dao/VenueModel.cc.o: \
  /home/wevix/SportsVenueBooking/src/db/dao/VenueModel.cc \
  /usr/include/stdc-predef.h \
- /home/wevix/SportsVenueBooking/include/VenueModel.h \
+ /home/wevix/SportsVenueBooking/include/model/VenueModel.h \
  /usr/include/c++/13/string /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -261,12 +261,12 @@ CMakeFiles/VenueServerApp.dir/src/db/dao/VenueModel.cc.o: \
  /usr/include/nlohmann/ordered_map.hpp \
  /usr/include/nlohmann/detail/macro_unscope.hpp \
  /usr/include/nlohmann/thirdparty/hedley/hedley_undef.hpp \
- /home/wevix/SportsVenueBooking/include/Venue.h \
- /home/wevix/SportsVenueBooking/include/CommonConnectionPool.h \
+ /home/wevix/SportsVenueBooking/include/model/Venue.h \
+ /home/wevix/SportsVenueBooking/include/db/CommonConnectionPool.h \
  /usr/include/c++/13/queue /usr/include/c++/13/deque \
  /usr/include/c++/13/bits/stl_deque.h /usr/include/c++/13/bits/deque.tcc \
  /usr/include/c++/13/bits/stl_queue.h \
- /home/wevix/SportsVenueBooking/include/Connection.h \
+ /home/wevix/SportsVenueBooking/include/db/Connection.h \
  /usr/include/mysql/mysql.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
  /usr/include/mysql/field_types.h /usr/include/mysql/my_list.h \

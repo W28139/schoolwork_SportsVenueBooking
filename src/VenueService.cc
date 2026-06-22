@@ -27,6 +27,8 @@ VenueService::VenueService() {
     _handlerMap[REG_MSG] = std::bind(&VenueService::reg, this, std::placeholders::_1, std::placeholders::_2);
     _handlerMap[QUERY_VENUE_MSG] = std::bind(&VenueService::queryVenue, this, std::placeholders::_1, std::placeholders::_2);
     _handlerMap[BOOK_VENUE_MSG] = std::bind(&VenueService::bookVenue, this, std::placeholders::_1, std::placeholders::_2);
+    _handlerMap[ADD_VENUE_MSG] = std::bind(&VenueService::addVenue, this, _1, _2);
+    _handlerMap[DEL_VENUE_MSG] = std::bind(&VenueService::delVenue, this, _1, _2);
 }
 
 // void VenueService::connectRedis(const std::string& ip, int port) 
@@ -62,6 +64,7 @@ void VenueService::login(const TcpConnectionPtr& conn, json& js) {
         response["errno"] = 0;
         response["id"] = user.getId();
         response["name"] = user.getName();
+        response["role"] = user.getRole();
     } else {
         // 登录失败
         response["errno"] = 1;
@@ -178,20 +181,23 @@ void VenueService::bookVenue(const TcpConnectionPtr& conn, json& js)
 // 查询逻辑 (包含Redis 逻辑)
 void VenueService::queryVenue(const TcpConnectionPtr& conn, json& js) {
     string date = js["date"];
+    std::cout << "DEBUG: 收到查询请求，日期 = " << date << std::endl;
 
     // 1. 查 Redis 缓存
     string cached_str = _redisModel.getVenueCache(date);
     if (!cached_str.empty()) {
         json response;
         response["msgid"] = QUERY_VENUE_ACK;
-        response["venues"] = json::parse(cached_str);
+        response["venue"] = json::parse(cached_str);
         conn->send(response.dump());
         return;
     }
 
     // 2. 缓存失效，查 MySQL
     std::vector<VenueReservationInfo> availableVenues = _venueModel.queryAvailable(date);
+    std::cout << "DEBUG: 数据库返回场地数量 = " << availableVenues.size() << std::endl;
     nlohmann::json venues_json = availableVenues; 
+    std::cout << "DEBUG: 序列化后的 JSON = " << venues_json.dump() << std::endl;
 
     // 3. 回写 Redis
     _redisModel.setVenueCache(date, venues_json.dump());
@@ -199,6 +205,40 @@ void VenueService::queryVenue(const TcpConnectionPtr& conn, json& js) {
     // 4. 返回响应
     json response;
     response["msgid"] = QUERY_VENUE_ACK;
-    response["venues"] = venues_json;
+    response["venue"] = venues_json;
+    conn->send(response.dump());
+}
+
+
+// 管理员操作
+void VenueService::addVenue(const TcpConnectionPtr& conn, json& js) {
+    string vname = js["venue_name"];
+
+    json response;
+    response["msgid"] = ADD_VENUE_ACK;
+    if (_venueModel.addVenue(vname)) {
+        _redisModel.clearAllVenueCache(); 
+        response["errno"] = 0;
+        response["errmsg"] = "添加成功";
+    } else {
+        response["errno"] = 1;
+        response["errmsg"] = "添加失败";
+    }
+    conn->send(response.dump());
+}
+
+void VenueService::delVenue(const TcpConnectionPtr& conn, json& js) {
+    int vid = js["venue_id"];
+
+    json response;
+    response["msgid"] = DEL_VENUE_ACK;
+    if (_venueModel.delVenue(vid)) {
+        _redisModel.clearAllVenueCache(); 
+        response["errno"] = 0;
+        response["errmsg"] = "删除成功";
+    } else {
+        response["errno"] = 1;
+        response["errmsg"] = "删除失败";
+    }
     conn->send(response.dump());
 }

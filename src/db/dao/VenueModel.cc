@@ -5,7 +5,7 @@ std::vector<VenueReservationInfo> VenueModel::queryAvailable(std::string date) {
     // 这是一个高效的 SQL，通过左连接一次性查出场地和预约状态
     char sql[512] = {0};
     sprintf(sql, "SELECT v.id, v.name, r.user_id, r.time_slot FROM venue v "
-                 "LEFT JOIN reservations r ON v.id = r.venue_id AND r.res_date = '%s'", 
+                 "LEFT JOIN reservation r ON v.id = r.venue_id AND r.res_date = '%s'", 
                  date.c_str());
 
     std::vector<VenueReservationInfo> vec;
@@ -20,7 +20,7 @@ std::vector<VenueReservationInfo> VenueModel::queryAvailable(std::string date) {
                 info.venue_name = row[1];
                 info.date = date;
                 // 如果 row[3] 不为空，说明该时段已被占，记录占有者的 uid，否则为 0
-                info.time_slot = row[3] ? atoi(row[3]) : 0; 
+                info.time_slot = row[3] ? atoi(row[3]) : -1; 
                 info.is_available = (row[3] == nullptr);
                 vec.push_back(info);
             }
@@ -66,5 +66,23 @@ bool VenueModel::cancelBooking(int userId, int venueId, std::string date, int sl
     if (sp) {
         return sp->update(sql);
     }
+    return false;
+}
+
+bool VenueModel::addVenue(string name) {
+    char sql[256] = {0};
+    // 默认给个价格和类型，实际生产中可以从前端传
+    sprintf(sql, "INSERT INTO venue(name, type, price) VALUES('%s', 'general', 50.0)", name.c_str());
+    auto sp = ConnectionPool::getConnectionPool()->getConnection();
+    if (sp) return sp->update(sql);
+    return false;
+}
+
+// 删除场地
+bool VenueModel::delVenue(int venueId) {
+    char sql[256] = {0};
+    sprintf(sql, "DELETE FROM venue WHERE id = %d", venueId);
+    auto sp = ConnectionPool::getConnectionPool()->getConnection();
+    if (sp) return sp->update(sql);
     return false;
 }

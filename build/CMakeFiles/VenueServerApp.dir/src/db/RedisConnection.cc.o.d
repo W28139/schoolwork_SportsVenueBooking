@@ -1,7 +1,7 @@
 CMakeFiles/VenueServerApp.dir/src/db/RedisConnection.cc.o: \
  /home/wevix/SportsVenueBooking/src/db/RedisConnection.cc \
  /usr/include/stdc-predef.h \
- /home/wevix/SportsVenueBooking/include/RedisConnection.h \
+ /home/wevix/SportsVenueBooking/include/db/RedisConnection.h \
  /usr/local/include/hiredis/hiredis.h /usr/local/include/hiredis/read.h \
  /usr/include/stdio.h \
  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \

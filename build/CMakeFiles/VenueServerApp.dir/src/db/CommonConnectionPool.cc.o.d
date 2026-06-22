@@ -1,7 +1,7 @@
 CMakeFiles/VenueServerApp.dir/src/db/CommonConnectionPool.cc.o: \
  /home/wevix/SportsVenueBooking/src/db/CommonConnectionPool.cc \
  /usr/include/stdc-predef.h \
- /home/wevix/SportsVenueBooking/include/CommonConnectionPool.h \
+ /home/wevix/SportsVenueBooking/include/db/CommonConnectionPool.h \
  /usr/include/c++/13/string /usr/include/c++/13/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h \
@@ -118,7 +118,7 @@ CMakeFiles/VenueServerApp.dir/src/db/CommonConnectionPool.cc.o: \
  /usr/include/c++/13/bits/vector.tcc /usr/include/c++/13/bits/stl_heap.h \
  /usr/include/c++/13/bits/stl_queue.h \
  /usr/include/c++/13/bits/uses_allocator.h \
- /home/wevix/SportsVenueBooking/include/Connection.h \
+ /home/wevix/SportsVenueBooking/include/db/Connection.h \
  /usr/include/mysql/mysql.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \
