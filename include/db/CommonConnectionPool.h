@@ -52,5 +52,4 @@ private:
     std::atomic_int _connectionCnt;     // 记录所创建的连接的Connection的总数量
 
     condition_variable cv;      // 条件变量，用于连接生产线程连接和消费线程的通信
-
 };

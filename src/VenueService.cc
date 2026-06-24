@@ -27,6 +27,7 @@ VenueService::VenueService() {
     _handlerMap[REG_MSG] = std::bind(&VenueService::reg, this, std::placeholders::_1, std::placeholders::_2);
     _handlerMap[QUERY_VENUE_MSG] = std::bind(&VenueService::queryVenue, this, std::placeholders::_1, std::placeholders::_2);
     _handlerMap[BOOK_VENUE_MSG] = std::bind(&VenueService::bookVenue, this, std::placeholders::_1, std::placeholders::_2);
+    // 管理员的
     _handlerMap[ADD_VENUE_MSG] = std::bind(&VenueService::addVenue, this, _1, _2);
     _handlerMap[DEL_VENUE_MSG] = std::bind(&VenueService::delVenue, this, _1, _2);
 }
